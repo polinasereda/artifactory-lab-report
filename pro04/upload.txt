@@ -1,0 +1,10 @@
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    240   0    235 100      5    255      5   00:01           00:01      0100    240   0    235 100      5    254      5   00:01           00:01      0100    240   0    235 100      5    254      5   00:01           00:01      0
+{
+  "errors" : [ {
+    "status" : 403,
+    "message" : "Artifact deletion error: Not enough permissions to delete/overwrite all artifacts under 'myapp-local/developer-test/test.txt' (user: 'developer' needs DELETE permission)."
+  } ]
+}
+HTTP-код: 403

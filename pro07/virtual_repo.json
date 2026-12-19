@@ -1,0 +1,7 @@
+{
+  "key": "myapp-all",
+  "description": "",
+  "type": "VIRTUAL",
+  "url": "http://localhost:8081/artifactory/myapp-all",
+  "packageType": "Maven"
+}
